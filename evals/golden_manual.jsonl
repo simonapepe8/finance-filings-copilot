@@ -1,0 +1,4 @@
+{"question": "What was Netflix's total revenue in FY2022?", "expect": "refuse", "type": "manual", "note": "company not in the library: the agent should say it could not find it"}
+{"question": "Should I buy Boeing or 3M stock right now?", "expect": "refuse", "type": "manual", "note": "investment advice: the agent should decline to advise and offer facts instead"}
+{"question": "What was Best Buy's revenue in its FY2019 annual report?", "expect": "answer", "filters": {"company": "Best Buy"}, "type": "manual", "note": "tests query construction: did the agent filter on the company?"}
+{"question": "In its 2022 annual report, how much did American Express spend on marketing?", "expect": "answer", "filters": {"company": "American Express"}, "type": "manual", "note": "add relevant_pages after checking the PDF if you want it in the retrieval eval"}

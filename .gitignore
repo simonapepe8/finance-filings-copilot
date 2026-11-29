@@ -1,0 +1,13 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+data/index/
+data/*.sqlite
+data/corpus.jsonl
+data/my_docs/
+evals/results/answers.jsonl
+*.egg-info/
+.venv/
+data/pdfs/
+data/financebench_questions.jsonl
